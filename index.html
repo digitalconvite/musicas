@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossa Playlist - Casamento</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Ícones do App/Navegador -->
+  <link href="imagens/icon.png" rel="shortcut icon"/>
+  <link href="imagens/icon-192.png" rel="icon" sizes="192x192"/>
+  <link href="imagens/icon-180.png" rel="apple-touch-icon" sizes="180x180"/>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS Local -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="card-container">
+    <!-- Foto do Topo (Opcional - pode manter a mesma imagem do convite) -->
+    <div class="top-photo-wrapper">
+      <img src="imagens/foto-casal1.jpg" alt="Foto Casal Topo">
+    </div>
+
+    <div class="main-content">
+      <div class="names-container">
+        <h1 class="couple-names">
+          Nossa trilha
+        </h1>
+      </div>
+
+      <p class="invitation-text">
+        Cada música aqui faz parte da nossa história. Aperte o play e entre no clima do nosso grande dia.
+      </p>
+
+      <div class="divider-line"></div>
+
+      <!-- PLAYER DE ÁUDIO -->
+      <div class="player-card">
+        <div class="now-playing">
+          <div class="music-disc" id="musicDisc">
+            <i class="fa-solid fa-music"></i>
+          </div>
+          <div class="track-info">
+            <h2 id="currentTitle">Selecione uma música</h2>
+            <p id="currentArtist">Pasta audio/</p>
+          </div>
+        </div>
+
+        <!-- Barra de Progresso -->
+        <div class="progress-wrapper">
+          <span id="currentTime">0:00</span>
+          <input type="range" id="progressBar" value="0" min="0" max="100" step="0.1" aria-label="Progresso da música">
+          <span id="duration">0:00</span>
+        </div>
+
+        <!-- Controles -->
+        <div class="player-controls">
+          <button id="prevBtn" class="control-btn" aria-label="Música anterior">
+            <i class="fa-solid fa-backward-step"></i>
+          </button>
+
+          <button id="playPauseBtn" class="control-btn play-main" aria-label="Tocar ou pausar">
+            <i class="fa-solid fa-play"></i>
+          </button>
+
+          <button id="nextBtn" class="control-btn" aria-label="Próxima música">
+            <i class="fa-solid fa-forward-step"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="divider-line"></div>
+
+      <!-- LISTA DE MÚSICAS -->
+      <div class="playlist-section">
+        <h3 class="playlist-heading">Lista de Músicas</h3>
+        <ul id="playlist" class="playlist-list">
+          <!-- Gerado automaticamente pelo script.js -->
+        </ul>
+      </div>
+
+      <div class="waiting-text">
+        Com amor,<br>Noivos
+      </div>
+    </div>
+
+    <!-- Foto do Rodapé (Opcional) -->
+    <div class="bottom-section">
+      <div class="bottom-photo-wrapper">
+        <img src="imagens/foto-final.png" alt="Flores douradas">
+      </div>
+    </div>
+  </div>
+
+  <audio id="audioPlayer" preload="metadata"></audio>
+  <script src="./script.js"></script>
+</body>
+</html>
