@@ -12,6 +12,11 @@ const tracks = [
     artist: "Ed Sheeran",
     file: "audio/ed-sheeran-thinking-out-load.mp3"
   },
+   {
+    title: "A thousand years",
+    artist: "Christina Perri",
+    file: "a-thousand-years-christina-perri.mp3"
+  },
   {
     title: "Jesus meu esposo",
     artist: "Colo de Deus",
@@ -23,7 +28,7 @@ const tracks = [
     file: "audio/colo-de-Deus-Jesus-meu-esposo.mp3"
   },
   {
-    title: "Música 01",
+    title: "Instrumental violino",
     artist: "Cerimônia",
     file: "audio/instrumental-violino.mp3"
   }
