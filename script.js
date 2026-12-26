@@ -15,7 +15,7 @@ const tracks = [
    {
     title: "A thousand years",
     artist: "Christina Perri",
-    file: "a-thousand-years-christina-perri.mp3"
+    file: "audio/a-thousand-years-christina-perri.mp3"
   },
   {
     title: "Jesus meu esposo",
