@@ -36,6 +36,11 @@ const tracks = [
     title: "Divenire",
     artist: "Einaudi",
     file: "audio/einaudi-divenire.mp3"
+   },
+   {
+    title: "Ordinary",
+    artist: "Alex Warren",
+    file: "audio/alex-warren-ordinary.mp3"
    }
 ];
 
