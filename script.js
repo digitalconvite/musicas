@@ -50,7 +50,7 @@ const tracks = [
    {
     title: "Hallelujah",
     artist: "Instrumental",
-    file: "audio/ellie-goulding-how-long-will-i-love-you.mp3"
+    file: "audio/hallelujah-instrumental.mp3"
    } 
 ];
 
