@@ -24,14 +24,19 @@ const tracks = [
   },
   {
     title: "Jesus meu esposo (Instrumental)",
-    artist: "Recepção",
+    artist: "Colo de Deus",
     file: "audio/colo-de-Deus-Jesus-meu-esposo.mp3"
   },
   {
     title: "Instrumental violino",
-    artist: "Cerimônia",
+    artist: "Instrumental",
     file: "audio/instrumental-violino.mp3"
-  }
+  },
+   {
+    title: "Divenire",
+    artist: "Einaudi",
+    file: "audio/einaudi-divenire.mp3"
+   }
 ];
 
 const audioPlayer = document.getElementById("audioPlayer");
