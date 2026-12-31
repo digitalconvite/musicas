@@ -17,6 +17,16 @@ const tracks = [
     artist: "Christina Perri",
     file: "audio/a-thousand-years-christina-perri.mp3"
   },
+    {
+    title: "Ordinary",
+    artist: "Alex Warren",
+    file: "audio/alex-warren-ordinary.mp3"
+   },
+ {
+    title: "How long will i love you",
+    artist: "Ellie Goulding",
+    file: "audio/ellie-goulding-how-long-will-i-love-you.mp3"
+   },
   {
     title: "Jesus meu esposo",
     artist: "Colo de Deus",
@@ -38,10 +48,10 @@ const tracks = [
     file: "audio/einaudi-divenire.mp3"
    },
    {
-    title: "Ordinary",
-    artist: "Alex Warren",
-    file: "audio/alex-warren-ordinary.mp3"
-   }
+    title: "Hallelujah",
+    artist: "Instrumental",
+    file: "audio/ellie-goulding-how-long-will-i-love-you.mp3"
+   } 
 ];
 
 const audioPlayer = document.getElementById("audioPlayer");
